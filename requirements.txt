@@ -1,0 +1,22 @@
+# Layer 1 — Data Ingestion
+# pip install -r requirements.txt
+
+# Core
+pandas>=2.0
+numpy>=1.26
+requests>=2.31
+python-dotenv>=1.0
+
+# Database
+sqlalchemy>=2.0
+psycopg2-binary>=2.9      # PostgreSQL driver
+
+# Serialisation
+pyarrow>=14.0             # Parquet read/write
+
+# Scheduling (pick one)
+apache-airflow>=2.8       # full DAG orchestration
+# snakemake>=8.0          # lightweight pipeline alternative
+
+# Optional: faster HTTP for real-time connector
+aiohttp>=3.9              # async variant of requests (for Validic batch calls)
